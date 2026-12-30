@@ -1,0 +1,12 @@
+{
+  "name": "origem-cedro",
+  "version": "1.6.6",
+  "private": true,
+  "description": "Simulação local de uma aldeia fictícia com oito fundadores.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node iniciar.cjs",
+    "demo": "node iniciar.cjs --demo",
+    "test": "node --test testes/origem.test.cjs"
+  }
+}
